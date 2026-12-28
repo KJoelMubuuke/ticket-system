@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+<hibernate-configuration>
+    <session-factory>
+        <!-- DB_URL, DB_USER and DB_PASSWORD in the environment override these. -->
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/call_center_tickets?createDatabaseIfNotExist=true</property>
+        <property name="hibernate.connection.username">root</property>
+
+        <!-- Convenient for a small local tool. Use migrations for a shared database. -->
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <mapping class="com.joel.tickets.domain.Ticket"/>
+    </session-factory>
+</hibernate-configuration>
