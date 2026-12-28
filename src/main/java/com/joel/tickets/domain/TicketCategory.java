@@ -1,4 +1,4 @@
-package com.joel.entity;
+package com.joel.tickets.domain;
 
 public enum TicketCategory {
     TECHNICAL,
